@@ -1,0 +1,102 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Help Height: 0
+    Property Tree Widget:
+      Expanded:
+        - /JT16 live1
+        - /JT16 live1/Status1
+      Splitter Ratio: 0.52
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid (1 m)
+      Alpha: 0.32
+      Color: 96; 127; 155
+      Cell Size: 1
+      Plane: XY
+      Plane Cell Count: 18
+      Reference Frame: <Fixed Frame>
+      Value: true
+    - Class: rviz_default_plugins/Axes
+      Enabled: true
+      Name: Sensor axes
+      Length: 0.35
+      Radius: 0.014
+      Reference Frame: jt16
+      Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: JT16 live
+      Enabled: true
+      Alpha: 1
+      Autocompute Value Bounds:
+        Max Value: 3.5
+        Min Value: -0.40
+        Value: false
+      Axis: Z
+      Color Transformer: AxisColor
+      Decay Time: 0
+      Position Transformer: XYZ
+      Selectable: true
+      Size (Pixels): 4
+      Size (m): 0.025
+      Style: Points
+      Topic:
+        Depth: 3
+        Durability Policy: Volatile
+        Filter size: 3
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /jt16/points
+      Use Fixed Frame: true
+      Value: true
+    - Class: rviz_default_plugins/Image
+      Name: IMU
+      Enabled: true
+      Normalize Range: true
+      Topic:
+        Depth: 2
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /jt16/imu_panel
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 12; 19; 31
+    Fixed Frame: jt16
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+      Line color: 255; 235; 127
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 13
+      Focal Point:
+        X: -1.7
+        Y: -3.1
+        Z: 1
+      Name: Current View
+      Near Clip Distance: 0.01
+      Pitch: 0.82
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz_default_plugins)
+      Yaw: 2.8
+Window Geometry:
+  Width: 2470
+  Height: 1450
+  Hide Left Dock: false
+  Hide Right Dock: false
+  X: 50
+  Y: 40
